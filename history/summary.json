@@ -69,13 +69,13 @@
     "url": "https://group.mybigday.com.tw",
     "icon": "https://icons.duckduckgo.com/ip3/group.mybigday.com.tw.ico",
     "slug": "group-legacy",
-    "status": "up",
+    "status": "down",
     "uptime": "99.94%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.90%",
-    "time": 808,
+    "time": 809,
     "timeDay": 655,
     "timeWeek": 575,
     "timeMonth": 622,
@@ -83,7 +83,8 @@
     "dailyMinutesDown": {
       "2026-06-09": 30,
       "2026-06-27": 25,
-      "2026-07-10": 455
+      "2026-07-10": 455,
+      "2026-12-11": 0
     }
   },
   {
