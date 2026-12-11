@@ -23,8 +23,10 @@ sites:
       - 404
     assignees:
       - jhen0409
-  - name: Group (Legacy)
-    url: https://group.mybigday.com.tw
+  - name: Group
+    url: https://group.bricks.tools/api/not-found
+    expectedStatusCodes:
+      - 404
     assignees:
       - jhen0409
   - name: Media Flow
